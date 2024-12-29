@@ -17,3 +17,5 @@
 * It optimizes the data storages on integrating with other [AWS service](https://www.geeksforgeeks.org/top-aws-services/)s making things easier. 
 * Users can find the things easily rather than going for complicated detailing of infrastructure and administration. It provides a simplified approach for [big data analytics](https://www.geeksforgeeks.org/what-is-big-data-analytics/)
 
+* Both tools can be used together, with Spark leveraging Hadoop's storage system (HDFS) and resource manager (YARN), to take advantage of the strengths of both.
+
