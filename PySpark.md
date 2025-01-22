@@ -33,6 +33,9 @@ Cloud lakehouse uses databricksspark platform
 
 [Distributed computing](https://www.geeksforgeeks.org/what-is-distributed-computing/)
 
+### What is Apache spark??
+* Runs data processing workload  
+
 
 
 
