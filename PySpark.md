@@ -1,4 +1,4 @@
-Data lakes:
+[dataset](https://www.databricks.com/notebooks/gallery/SanFranciscoFireCallsAnalysis.html)Data lakes:
 
 Different layers:
 Data lakes store data (data collection and ingestion) (data storage and management)
