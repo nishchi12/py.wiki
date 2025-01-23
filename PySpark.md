@@ -34,7 +34,13 @@ Cloud lakehouse uses databricksspark platform
 [Distributed computing](https://www.geeksforgeeks.org/what-is-distributed-computing/)
 
 ### What is Apache spark??
+* data processing framework in data lake
 * Runs data processing workload  
+
+
+[Databricks community addition](https://community.cloud.databricks.com/compute/interactive?o=343692121029093)
+
+[Resources](https://github.com/LearningJournal/Spark-Programming-In-Python)
 
 
 
