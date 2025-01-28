@@ -27,3 +27,10 @@ scaling out: same size multi clusters. dynamically scaling
 maxing cache usage: auto caching can be max
 
 cluster keys: for large tables
+
+
+How to load to external stage like AWS,GCP,Azure
+
+Using storage integration object we will integrate from snowflake side by writing a code which holds stage type, role and path details
+
+We have to trust this connection from aws side by editing policy
