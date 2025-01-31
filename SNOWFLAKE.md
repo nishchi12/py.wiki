@@ -34,3 +34,12 @@ How to load to external stage like AWS,GCP,Azure
 Using storage integration object we will integrate from snowflake side by writing a code which holds stage type, role and path details
 
 We have to trust this connection from aws side by editing policy
+
+
+### SEMI STRUCTURED DATA:
+
+## Parquet
+
+* Parquet is a columnar storage file format that is used for efficiently storing and managing large datasets, particularly when dealing with semi-structured or structured data. Parquet is one of the most popular formats for big data processing because it is optimized for both storage and query performance.
+
+
